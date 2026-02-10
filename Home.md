@@ -1,4 +1,4 @@
 Welcome to the TeamD wiki!
 
-    *Meeting Schedule
-    *Communication Policies
+   * Meeting Schedule
+   * Communication Policies
