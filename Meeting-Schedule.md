@@ -1,7 +1,7 @@
 ### General Team Meeting Availability Link:
 [(https://timeful.app/e/aCeDb)](https://timeful.app/e/aCeDb)
 
-### Team Meeting Schedule:
+### Team Meeting Schedule
 | Day | Time | Meeting Title | Location |
 | --- | --- | --- | --- |
 | Monday | 12:45pm - 1:00pm | Scrum Stand-up | Ferland |
