@@ -1,3 +1,6 @@
+### General Team Meeting Availability Link:
+[(https://timeful.app/e/aCeDb)](https://timeful.app/e/aCeDb)
+
 ### Team Meeting Schedule:
 | Day | Time | Meeting Title | Location |
 | --- | --- | --- | --- |
